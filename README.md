@@ -1,55 +1,16 @@
-# Functional Modules
--------------------------------------------------------
-Library of front-end components and Functional Modules
+# React + Vite
 
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-### Multi-Factor Authentication (MFA) & Login Forms
-- Protects sensitive data from unauthorized access
-- Username/password fields, biometric triggers, OTP
-- "Remember this device toggles"
+Currently, two official plugins are available:
 
-### Persistent Navigation & Page Headers
-- Keeps users oriented in complex apps with deep menus
-- Role-bases navigation links
-- quick-search bars
-- notification bells
-- log out buttons
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-### Summary Dashboards (KPI Cards)
-- Gives users immediate snapshot of the current status after logging in
-- High Contrast cards showing information or data
+## React Compiler
 
-### Interactive Data Tables & Transaction Lists
-- Displays large amounts of data in structured clean way
-- Searchable, filterable and sortable rows of data
-  
-### Multi-Step Forms (Wizards)
-- Prevents user overwhelm when entering long, mandatory information
-- Progress bars and "Next/Back" steps used for forms
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Payment & Billing Gateways
-- Handles money movement securely inside the application
-- Credit card/ACH input fields
-- saved payment method selectors
-- co-pay calculators
-- instant receipt generators
+## Expanding the Oxlint configuration
 
-### Secure Messaging & Notification Centers
-- Replaces unencrypted email for private communication
-- Encrypted chat thread
-- document attachment tools
-- urgent alert banners
-
-### Document Viewers & Uploaders
-- Manages paperwork
-- drag-and-drop file zones
-- embedded PDF viewers for statements and medical summaries
-
-### Session Timeout Modals
-- Enforces strict compliance (lik HIPAA)
-- Pop up warnings with countdown timers ("Are you still there")
-- can automatically log out user
-
-### Compliance-Heady Footers
-- Provides legal disclosures and support access on every page
-- Could include privacy policies
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
