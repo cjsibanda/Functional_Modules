@@ -4,11 +4,12 @@
 ************************************/
 
 import LoginForm from './components/LoginForm'
+import './App.css'
 
 function App() {
   return (
     <main>
-      <h1>MFA Demo</h1>
+      <h1>MFA Module</h1>
       <LoginForm />
     </main>
   )
