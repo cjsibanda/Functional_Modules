@@ -16,4 +16,4 @@ function Dashboard() {
     )
 }
 
-export defualt Dashboard
+export default Dashboard
