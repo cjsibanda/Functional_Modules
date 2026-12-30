@@ -1,14 +1,23 @@
-/*******************************************
+/**************************************************
 * LoginForm.jsx 
 * CJ 12/30/2026
 * LoginForm Component
 * email and password fields
 * button to submit 
-********************************************/
+* handleSubmit will run when the form is submitted 
+***************************************************/
 
-function LoginForm() {
+function LoginForm({ onLogin}) {
+    //handleSubmit will will run when the form is submitted
+    function handleSubmit(event) {
+        //prevents the browser from reloading the page
+        event.preventDefault()
+        // tells LoginForm that the form was submitted
+        onLogin()
+    }
+
     return (
-        <form>
+        <form onsubmit={handleSubmit}>
             <h2>Sign In</h2>
 
             <div>
